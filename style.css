@@ -1,0 +1,81 @@
+/* Reset e Base con nuovo colore di sfondo */
+body {
+    background-color: #e9ecef; /* Colore di sfondo della pagina */
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+}
+
+/* Header */
+.header-section h1 {
+    letter-spacing: -1px;
+    color: #212529;
+}
+
+/* Card Filtri */
+.filter-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 16px;
+    border: none;
+}
+
+.form-label {
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: #4e73df;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+/* Input Personalizzati */
+.custom-input {
+    border: 2px solid #dee2e6;
+    border-radius: 10px;
+    padding: 12px 15px;
+    font-size: 0.95rem;
+    transition: all 0.2s ease-in-out;
+}
+
+.custom-input:focus {
+    border-color: #4e73df;
+    box-shadow: 0 0 0 0.2rem rgba(78, 115, 223, 0.1);
+}
+
+/* Container Tabella */
+.table-container {
+    background: #ffffff;
+    border-radius: 16px;
+    overflow: hidden; 
+    border: none;
+}
+
+.table thead {
+    background-color: #f8f9fc;
+}
+
+.table thead th {
+    padding: 18px 20px;
+    font-weight: 600;
+    color: #5a5c69;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    border-bottom: 2px solid #edf2f7;
+}
+
+.table tbody td {
+    padding: 18px 20px;
+    color: #3a3b45;
+    border-bottom: 1px solid #edf2f7;
+}
+
+/* Effetto Hover sulla riga */
+.table-hover tbody tr:hover {
+    background-color: #f1f4ff !important;
+}
+
+/* Stile speciale per l'email */
+#userTableBody td:last-child {
+    color: #4e73df;
+    font-weight: 500;
+}
